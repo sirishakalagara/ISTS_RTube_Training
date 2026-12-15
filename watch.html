@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML in 10 Minutes | eTube</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+  <header>
+    <a href="index.html"><img src="images/logo.png" alt="eTube logo" width="40"></a>
+    <h1>eTube</h1>
+    <nav>
+      <a href="index.html">Home</a> |
+      <a href="index.html#trending">Trending</a> |
+      <a href="table-videos.html">Table Videos</a> |
+      <a href="channel.html">Channel</a> |
+      <a href="upload.html">Upload</a> |
+      <a href="analytics.html">Studio</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- The video player: built into HTML5, no plugin needed -->
+    <video src="videos/html-basics.mp4" poster="images/thumbs/html-basics.jpg" width="300" controls>
+      Your browser does not support the video tag.
+    </video>
+
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/Kog-Ood-T04?si=RDi4MnUCQFbVQgrf" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <h2 class="video-title">HTML in 10 Minutes</h2>
+    <p>
+      <small>1.2M views &middot; 2 weeks ago</small> &middot;
+      <a href="channel.html"><strong>CodeCampus</strong></a> &middot;
+      <a href="#comments">Jump to comments</a>
+    </p>
+
+    <h3>Description</h3>
+    <p>
+      Learn the <strong>basics of HTML</strong> in just 10 minutes.
+      Perfect for <em>first-year</em> students and anyone preparing for placements.
+      <mark>NEW:</mark> notes PDF added below.
+    </p>
+    <p>
+      Bonus examples from the video: water is H<sub>2</sub>O, area is m<sup>2</sup>,
+      and a tag looks like &lt;p&gt;.
+      Course fee: <del>&#8377;499</del> <ins>FREE</ins>.
+    </p>
+    <p><a href="html-notes.pdf" download>Download the notes (PDF)</a></p>
+
+    <h3>Chapters</h3>
+    <pre class="chapters">
+00:00 Introduction
+01:30 What is HTML?
+03:10 Tags and attributes
+05:45 Links and images
+08:20 Lists, div and span
+    </pre>
+
+    <h3>Tags</h3>
+    <ul class="tags">
+      <li>#html</li>
+      <li>#webdevelopment</li>
+      <li>#placements</li>
+    </ul>
+
+    <h3>Up next</h3>
+    <ol>
+      <li><a href="index.html#video-css-flexbox">CSS Flexbox Made Easy</a></li>
+      <li><a href="index.html#video-js-basics">JavaScript for Beginners</a></li>
+      <li><a href="index.html#video-infosys-interview">Cracking the Infosys Interview</a></li>
+    </ol>
+
+    <h3 id="comments">Comments (3)</h3>
+    <ul class="comments">
+      <li><strong>Priya_ECE</strong> <small>2 days ago</small><br>Finally understood div vs span. Thank you!</li>
+      <li><strong>Ravi.codes</strong> <small>5 days ago</small><br>Chapter 05:45 was the best part.</li>
+      <li><strong>Anu K</strong> <small>1 week ago</small><br>Please make a CSS video next.</li>
+    </ul>
+  </main>
+
+  <footer>
+    <p><small>&copy; 2026 eTube &middot; <a href="#top">Back to top</a></small></p>
+  </footer>
+
+</body>
+</html>

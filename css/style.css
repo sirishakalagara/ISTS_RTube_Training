@@ -1,0 +1,348 @@
+/* =========================================================
+   RTube - Day 2 stylesheet (CSS2)
+   One file styles all five pages.
+   ========================================================= */
+
+/* ---------- 1. Universal + page basics ---------- */
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Roboto, Arial, Helvetica, sans-serif;  /* font stack */
+  font-size: 15px;
+  line-height: 1.6;
+  color: #0f0f0f;                 /* near-black text, like video sites */
+  background-color: #ffffff;
+}
+
+main {
+  padding: 16px 24px;
+}
+
+/* ---------- 2. Header and navigation ---------- */
+header {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e5e5;
+  padding: 8px 24px;
+}
+
+header img {
+  vertical-align: middle;
+}
+
+header h1 {
+  display: inline;
+  font-size: 22px;
+  letter-spacing: -1px;
+  vertical-align: middle;
+  margin-left: 4px;
+}
+
+nav {
+  display: inline;
+  margin-left: 32px;
+  color: #cccccc;                 /* colours the | separators */
+}
+
+nav a,
+nav a:link,
+nav a:visited {                   /* beats a:link (more specific) */
+  color: #0f0f0f;
+  text-decoration: none;          /* remove underline */
+  font-weight: bold;
+  padding: 6px 12px;
+}
+
+nav a:hover {
+  background-color: #f2f2f2;
+}
+
+/* ---------- 3. Headings and text ---------- */
+h2 {
+  font-size: 22px;
+  margin: 16px 0 8px 0;
+}
+
+h3 {
+  font-size: 17px;
+  margin: 16px 0 6px 0;
+}
+
+p {
+  margin-bottom: 8px;
+}
+
+ul, ol {
+  margin-left: 24px;              /* the * reset removed list indents */
+}
+
+/* ---------- 4. Links (LoVe HAte order) ---------- */
+a:link    { color: #065fd4; }
+a:visited { color: #065fd4; }
+a:hover   { color: #0f9d8a; }
+a:active  { color: #0f0f0f; }
+
+/* External links get a subtle colour (attribute selector) */
+a[target="_blank"] {
+  color: #0f9d8a;
+}
+
+/* ---------- 5. Video cards (home page) ---------- */
+.video-card {
+  margin-bottom: 24px;
+}
+
+.video-card img {
+  cursor: pointer;                /* thumbnails are clickable */
+}
+
+#video-infosys-interview img{
+    margin-bottom: 24px;
+    cursor: progress;
+}
+.video-card h3 {
+  font-size: 16px;
+  margin: 6px 0 2px 0;
+}
+
+.video-card h3 a {
+  color: #0f0f0f;
+  text-decoration: dotted;
+}
+
+.video-card h3 a:hover {
+  text-decoration: underline;
+}
+
+.video-card p {
+  margin: 0;
+  font-size: 14px;
+  color: #606060;                 /* grey meta text */
+}
+
+.video-card .channel {
+  font-weight: bold;
+}
+
+.video-card .duration {
+  background-color: #0f0f0f;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 1px 4px;
+}
+
+.video-card .views:before {
+  content: "\25B6  ";             /* small play symbol before views */
+  font-size: 10px;
+}
+
+/* ---------- 6. Lists ---------- */
+ul.categories {
+  list-style: none;
+  margin-left: 0;
+}
+
+ul.categories li {
+  display: inline;
+  background-color: #f2f2f2;
+  padding: 6px 12px;
+  margin-right: 8px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+ul.categories li:hover {
+  background-color: #0f0f0f;
+  color: #ffffff;
+}
+
+ul.tags {
+  list-style: none;
+  margin-left: 0;
+}
+
+ul.tags li {
+  display: inline;
+  color: #065fd4;
+  margin-right: 8px;
+}
+
+ol.playlist {
+  list-style-type: upper-roman;
+  list-style-position: inside;
+  margin-left: 0;
+}
+
+ol.playlist ul {
+  list-style-type: square;
+  margin-left: 32px;
+}
+
+ul.comments {
+  list-style: none;
+  margin-left: 0;
+}
+
+ul.comments li {
+  border-bottom: 1px solid #eeeeee;
+  padding: 8px 0;
+}
+
+ul.comments small {
+  color: #606060;
+}
+
+/* ---------- 7. Watch page ---------- */
+video {
+  background-color: #000000;
+}
+
+.video-title {
+  font-size: 20px;
+}
+
+pre.chapters {
+  background-color: #f2f2f2;
+  padding: 12px;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 14px;
+}
+
+mark {
+  background-color: #fff3b0;
+}
+
+/* ---------- 8. Channel page ---------- */
+.channel-info h2 {
+  margin-top: 8px;
+}
+
+.subscribers {
+  color: #606060;
+}
+
+.subscribe-btn {
+  background-color: #0f0f0f;
+  color: #ffffff;
+  font-weight: bold;
+  padding: 6px 16px;
+  margin-left: 12px;
+  cursor: pointer;
+}
+
+.subscribe-btn:hover {
+  background-color: #272727;
+}
+
+dl dt {
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+dl dd {
+  margin-left: 16px;
+  color: #606060;
+}
+
+/* ---------- 9. Upload page ---------- */
+.btn-disabled {
+  background-color: #e5e5e5;
+  color: #909090;
+  padding: 8px 16px;
+  cursor: not-allowed;            /* tells the user: not yet */
+}
+
+/* ---------- 10. Tables (Studio analytics) ---------- */
+table {
+  border-collapse: collapse;      /* single lines, not double */
+  width: 100%;
+  margin: 12px 0 24px 0;
+}
+
+caption {
+  caption-side: top;
+  text-align: left;
+  font-weight: bold;
+  padding: 8px 0;
+}
+
+th, td {
+  border: 1px solid #e5e5e5;
+  padding: 10px 12px;
+  text-align: left;
+}
+
+th {
+  background-color: #0f9d8a;      /* eTube teal */
+  color: #ffffff;
+}
+
+table.analytics td {
+  text-align: right;              /* numbers line up on the right */
+}
+
+table.analytics td:first-child {
+  text-align: left;
+}
+
+table.analytics tbody tr:hover {
+  background-color: #e8f6f3;      /* row highlight */
+}
+
+tfoot td {
+  font-weight: bold;
+  background-color: #f2f2f2;
+}
+
+table.schedule td {
+  text-align: center;
+}
+
+/* ---------- 11. Footer ---------- */
+footer {
+  border-top: 1px solid #e5e5e5;
+  padding: 16px 24px;
+  color: #606060;
+}
+
+/* ---------- 12. Table Videos page (cards inside a table) ---------- */
+/* Replaces the old HTML attributes border="1" cellpadding="10" cellspacing="0" */
+table.video-table {
+  border-collapse: separate;
+  border-spacing: 16px;           /* gap between cells (was cellspacing) */
+  width: 100%;
+}
+
+table.video-table img {
+  width: 100%;                    /* thumbnail shrinks to fit its cell */
+  height: auto;
+}
+
+table.video-table td {
+  border: 1px solid #e5e5e5;      /* was border="1" */
+  padding: 12px;                  /* was cellpadding="10" */
+  width: 33%;
+  vertical-align: top;
+  text-align: left;
+  background-color: #ffffff;
+}
+
+table.video-table td:hover {
+  background-color: #f9f9f9;
+  border-color: #0f9d8a;
+}
+
+table.video-table caption {
+  font-size: 20px;
+}
+
+/* ---------- 13. Embedded video (iframe) ---------- */
+iframe {
+  display: block;
+  margin-top: 16px;
+  border: 0;
+}
